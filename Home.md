@@ -40,8 +40,4 @@ as general hang-out area, or work-space for those that need it.
 |4:05pm      | 4:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
 |4:35pm      | 5:00pm   | &mdash; | 80.03.15 - Ellen Broad    |
 |4:35pm      | 5:00pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|5:05pm      | 5:30pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|5:05pm      | 5:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|5:35pm      | 6:00pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|5:35pm      | 6:00pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
 | *Closing!* ||||
