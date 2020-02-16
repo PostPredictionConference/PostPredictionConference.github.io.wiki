@@ -1,6 +1,6 @@
 # Unconference Schedule
 
-## Areas within Rooms
+## Rooms
 
 Each room will support one session. We've named each room after a famous
 person working in the field.
@@ -12,6 +12,8 @@ person working in the field.
 The Shoshana Zuboff room will not be used for sessions, and can be used instead
 as general hang-out area, or work-space for those that need it.
 
+
+## Schedule
 
 | Start Time | End Time | Topic | Room                        |
 |------------|----------|-------|-----------------------------|
