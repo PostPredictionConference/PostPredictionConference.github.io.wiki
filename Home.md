@@ -52,7 +52,7 @@ Old schedule format
 -->
 
 
-| Start Time | End Time | Ellen Broad | Lizzie O'Shea |
+| Start Time | End Time | 80.03.15 - Ellen Broad | 80.03.06 - Lizzie O'Shea |
 |------------|----------|-------------|---------------|
 | *Block 1*  ||||
 | 9:00am     | 10:30pm  | **Together; Opening; Propose Sessions** | |
