@@ -12,32 +12,39 @@ person working in the field.
 The Shoshana Zuboff room will not be used for sessions, and can be used instead
 as general hang-out area, or work-space for those that need it.
 
+## Plan
+
+1. Propose sessions
+2. Go to sessions; 30 minutes each.
+3. Regroup, share
+
 
 ## Schedule
 
 | Start Time | End Time | Topic | Room                        |
 |------------|----------|-------|-----------------------------|
 | *Block 1* ||||
-|10:35am     | 11:00am  | &mdash; | 80.03.15 - Ellen Broad    |
-|10:35am     | 11:00am  | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|11:05am     | 11:30am  | &mdash; | 80.03.15 - Ellen Broad    |
-|11:05am     | 11:30am  | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|11:35am     | 12:00pm  | &mdash; | 80.03.15 - Ellen Broad    |
-|11:35am     | 12:00pm  | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|12:05pm     | 12:30pm  | &mdash; | 80.03.15 - Ellen Broad    |
-|12:05pm     | 12:30pm  | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|9:00am      | 10:30pm  | **Together; Opening; Propose Sessions** | 80.03.15 - Ellen Broad    |
+|10:30am     | 11:00am  | &mdash; | 80.03.15 - Ellen Broad    |
+|10:30am     | 11:00am  | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|11:05am     | 11:35am  | &mdash; | 80.03.15 - Ellen Broad    |
+|11:05am     | 11:35am  | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|11:35am     | 12:10pm  | &mdash; | 80.03.15 - Ellen Broad    |
+|11:35am     | 12:10pm  | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|12:15pm     | 12:30pm  | **Sharing** | 80.03.15 - Ellen Broad  |
 | *Lunch* ||||
 | *Block 2* ||||
-|1:35pm      | 2:00pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|1:35pm      | 2:00pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|2:05pm      | 2:30pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|2:05pm      | 2:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|3:05pm      | 3:30pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|3:05pm      | 3:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|1:00pm      | 1:30pm   | **Together; Propose Sessions** | 80.03.15 - Ellen Broad    |
+|1:30pm      | 2:00pm   | &mdash; | 80.03.15 - Ellen Broad    |
+|1:30pm      | 2:00pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|2:05pm      | 2:40pm   | &mdash; | 80.03.15 - Ellen Broad    |
+|2:05pm      | 2:40pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|2:45pm      | 3:00pm   | **Sharing** | 80.03.15 - Ellen Broad    |
 | *Break* ||||
 | *Block 3* ||||
-|4:05pm      | 4:30pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|4:05pm      | 4:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
-|4:35pm      | 5:00pm   | &mdash; | 80.03.15 - Ellen Broad    |
-|4:35pm      | 5:00pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|3:30pm      | 4:00pm   | **Together; Propose Sessions** | 80.03.15 - Ellen Broad    |
+|4:00pm      | 4:30pm   | &mdash; | 80.03.15 - Ellen Broad    |
+|4:00pm      | 4:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
+|4:35pm      | 5:00pm   | **Sharing; Close** | 80.03.15 - Ellen Broad    |
 | *Closing!* ||||
+
