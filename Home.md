@@ -21,6 +21,8 @@ as general hang-out area, or work-space for those that need it.
 
 ## Schedule
 
+<!--
+Old schedule format
 | Start Time | End Time | Topic | Room                        |
 |------------|----------|-------|-----------------------------|
 | *Block 1* ||||
@@ -47,4 +49,26 @@ as general hang-out area, or work-space for those that need it.
 |4:00pm      | 4:30pm   | &mdash; | 80.03.06 - Lizzie O'Shea  |
 |4:35pm      | 5:30pm   | **Together; Sharing; Close** | 80.03.15 - Ellen Broad    |
 | *Closing!* ||||
+-->
+
+
+| Start Time | End Time | Ellen Broad | Lizzie O'Shea |
+|------------|----------|-------------|---------------|
+| *Block 1*  ||||
+| 9:00am     | 10:30pm  | **Together; Opening; Propose Sessions** | |
+| 10:30am    | 11:00am | &mdash; | &mdash; |
+| 11:05am    | 11:35am | &mdash; | &mdash; |
+| 11:35am    | 12:10pm | &mdash; | &mdash; |
+| 12:15pm    | 12:30pm | **Together; Sharing** | |
+| 12:30pm    |  1:00pm | **Lunch** | |
+| *Block 2*  ||||
+| 1:00pm     | 1:30pm | **Together; Propose Sessions** |
+| 1:30pm     | 2:00pm | &mdash; | &mdash; |
+| 2:05pm     | 2:35pm | &mdash; | &mdash; |
+| 2:40pm     | 3:00pm | **Together; Sharing** | |
+| 3:00pm     | 3:30pm | **Break** | |
+| *Block 3*  ||||
+| 3:30pm     | 4:00pm | **Together; Propose Sessions** |
+| 4:00pm     | 4:30pm | &mdash; | &mdash; |
+| 4:35pm     | 5:30pm | **Together; Sharing; Close** | |
 
